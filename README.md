@@ -1,8 +1,8 @@
-# DoraAgent - 智能剧本生成服务
+# yarn_spinner_coder - Yarn Spinner 文字冒险生成智能体
 
 ## 项目简介
 
-DoraAgent 是一个基于**仓颉语言**开发的智能剧本生成服务，使用**CangjieMagic AI框架**和**Cjoy Web框架**，专门将主题描述自动转换为符合Yarn Spinner规范的交互式游戏剧本。
+yarn_spinner_coder 是一个基于**仓颉语言**开发的Yarn Spinner 文字冒险生成智能体，使用**CangjieMagic AI框架**和**Cjoy Web框架**，专门将主题描述自动转换为符合Yarn Spinner规范的交互式游戏剧本。
 
 ## 核心特性
 
@@ -28,7 +28,7 @@ DoraAgent 是一个基于**仓颉语言**开发的智能剧本生成服务，使
 ## 项目结构
 
 ```
-DoraAgent/
+yarn_spinner_coder/
 ├── src/                    # 源代码目录
 │   ├── main.cj            # 主程序入口
 │   ├── api.cj             # API接口定义
