@@ -1,0 +1,12 @@
+target/
+build-script-cache/
+.vscode/
+.arts/
+.cache/
+*.lock
+logs/
+.devbrain
+temp/
+
+# 仓颉
+*.macrocall
